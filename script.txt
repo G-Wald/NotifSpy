@@ -1,0 +1,13 @@
+@echo off
+
+echo Build...
+dotnet build
+
+echo  Build MSIX...
+& "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\MSBuild.exe" "C:\Users\gauth\Documents\Project C#\DofusSolution\NotifSpySolution\NotifSpyPackage\NotifSpy.Package.wapproj" /p:Configuration=Release /p:Platform=x64 /p:AppxBundle=Never /p:UapAppxPackageBuildMode=SideloadOnly /p:AppxPackageSigningEnabled=true /p:PackageCertificateKeyFile="C:\Users\gauth\Desktop\NotifSpy.pfx" /p:PackageCertificatePassword="monmotdepasse"
+
+echo Lancement...
+start "NotifSpy" shell:AppsFolder
+
+echo  Done
+pause

@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- net8 + windows10.0.19041 = acces aux WinRT APIs dont UserNotificationListener -->
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyTitle>NotifSpy</AssemblyTitle>
+    <RootNamespace>NotifSpy</RootNamespace>
+	  <ApplicationIcon>Assets\icon.ico</ApplicationIcon>
+    <!-- Active le tooling MSIX pour le packaging -->
+    <EnableMsixTooling>true</EnableMsixTooling>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Copie focus.ahk dans le dossier de sortie a cote de l exe -->
+    <Content Include="focus.ahk">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

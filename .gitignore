@@ -1,0 +1,17 @@
+# Build
+bin/
+obj/
+AppPackages/
+
+# Packages
+*.msix
+*.msixbundle
+
+# Binaries
+*.dll
+*.exe
+*.bin
+
+# Visual Studio
+.vs/
+*.user

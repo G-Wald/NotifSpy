@@ -1,0 +1,2 @@
+MainPackage=C:\Users\gauth\Documents\ProjectCsharp\DofusSolution\NotifSpySolution\NotifSpyPackage\bin\x64\Debug\NotifSpy.Package_1.0.18.0_x64_Debug.msix
+SymbolPackage=C:\Users\gauth\Documents\ProjectCsharp\DofusSolution\NotifSpySolution\NotifSpyPackage\obj\x64\Debug\Symbols\NotifSpy.Package_1.0.18.0_x64_Debug.appxsym
